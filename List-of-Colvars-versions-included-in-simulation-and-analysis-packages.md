@@ -7,6 +7,7 @@
 ### Versions included in LAMMPS
 LAMMPS version | Colvars version
 -------------- | ---------------
+stable_29Sep2021 | [2021-09-13](https://github.com/Colvars/colvars/releases/tag/lammps-stable_29Sep2021)
 stable_29Oct2020 | [2020-09-17](https://github.com/Colvars/colvars/releases/tag/lammps-stable_29Oct2020)
 stable_3Mar2020 | [2020-01-27](https://github.com/Colvars/colvars/releases/tag/lammps-stable_3Mar2020)
 stable_7Aug2019 | [2019-08-05](https://github.com/Colvars/colvars/releases/tag/lammps-stable_7Aug2019)
