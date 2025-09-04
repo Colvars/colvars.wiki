@@ -3,16 +3,16 @@
 ### Versions included in GROMACS
 GROMACS version | Colvars version
 -------------- | ---------------
-2026 | [](https://github.com/Colvars/colvars/tree/gromacs-2026)
-2025 | [](https://github.com/Colvars/colvars/tree/gromacs-2025)
-2024 | [](https://github.com/Colvars/colvars/tree/gromacs-2024)
+2026 | [2025-08-30](https://github.com/Colvars/colvars/tree/gromacs-2026)
+2025 | [2024-11-14](https://github.com/Colvars/colvars/tree/gromacs-2025)
+2024 | [2023-12-05](https://github.com/Colvars/colvars/tree/gromacs-2024)
 
 ### Versions included in LAMMPS
 LAMMPS version | Colvars version
 -------------- | ---------------
-develop | [](https://github.com/Colvars/colvars/tree/lammps-develop)
-stable_22Jul2025 | [](https://github.com/Colvars/colvars/tree/lammps-stable_22Jul2025)
-stable_29Aug2024 | [](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2024)
+develop | [2025-08-27](https://github.com/Colvars/colvars/tree/lammps-develop)
+stable_22Jul2025 | [2025-04-30](https://github.com/Colvars/colvars/tree/lammps-stable_22Jul2025)
+stable_29Aug2024 | [2024-06-04](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2024)
 stable_2Aug2023 | [2023-05-01](https://github.com/Colvars/colvars/releases/tag/lammps-stable_2Aug2023)
 stable_23Jun2022 | [2022-05-24](https://github.com/Colvars/colvars/releases/tag/lammps-stable_23Jun2022)
 stable_29Sep2021 | [2021-09-13](https://github.com/Colvars/colvars/releases/tag/lammps-stable_29Sep2021)
@@ -28,15 +28,15 @@ stable_31Mar2017 | [2017-03-09](https://github.com/Colvars/colvars/releases/tag/
 stable_17Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/lammps-stable_17Nov2016)
 stable_5Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/lammps-stable_5Nov2016)
 stable_4Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/lammps-stable_4Nov2016)
-stable_29Aug2014 | [](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2014)
+stable_29Aug2014 | [2024-06-04](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2014)
 
 ### Versions included in NAMD
 (Note: the Colvars version included in NAMD 2.12 is the same as the one included in 2.12b1 with only bugfixes applied: therefore, NAMD 2.12 does not correspond to a specific version of the Colvars source tree)
 
 NAMD version | Colvars version
 -------------- | ---------------
-3.1 | [](https://github.com/Colvars/colvars/tree/namd-3.1)
-3.0 | [](https://github.com/Colvars/colvars/tree/namd-3.0)
+3.1 | [2025-08-27](https://github.com/Colvars/colvars/tree/namd-3.1)
+3.0 | [2024-06-04](https://github.com/Colvars/colvars/tree/namd-3.0)
 2.14 | [2020-07-07](https://github.com/Colvars/colvars/releases/tag/namd-2.14)
 2.13 | [2018-10-16](https://github.com/Colvars/colvars/releases/tag/namd-2.13)
 2.12b1 | [2016-11-28](https://github.com/Colvars/colvars/releases/tag/namd-2.12b1)
