@@ -3,7 +3,6 @@
 ### Versions included in GROMACS
 GROMACS version | Colvars version
 -------------- | ---------------
-2049 | [2025-08-30](https://github.com/Colvars/colvars/tree/gromacs-2049)
 
 ### Versions included in LAMMPS
 LAMMPS version | Colvars version
@@ -42,3 +41,5 @@ VMD version | Colvars version
 1.9.3 | [2016-10-26](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.3)
 1.9.2 | [2014-10-13](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.2)
 
+
+This page was last updated on: 2025-09-04
