@@ -3,7 +3,6 @@
 ### Versions included in GROMACS
 GROMACS version | Colvars version
 -------------- | ---------------
-2049 | [2025-08-30](https://github.com/Colvars/colvars/tree/gromacs-2049)
 
 ### Versions included in LAMMPS
 LAMMPS version | Colvars version
