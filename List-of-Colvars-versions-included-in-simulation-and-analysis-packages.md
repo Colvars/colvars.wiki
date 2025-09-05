@@ -1,5 +1,7 @@
-This page only lists major (feature) releases of simulation packages, not patch releases (e.g. NAMD 3.0.2). Patch release generally do not contain a specific version of the Colvars master branch, but the same version as the previous major release, possibly with later fixes added.
  [[GROMACS](#versions-included-in-GROMACS)] [[LAMMPS](#versions-included-in-LAMMPS)] [[NAMD](#versions-included-in-NAMD)] [[VMD](#versions-included-in-VMD)]
+
+This page only lists major (feature) releases of simulation packages, not patch releases (e.g. NAMD 3.0.2). Patch release generally do not contain a specific version of the Colvars master branch, but the same version as the previous major release, possibly with later fixes added.
+
 
 ### Versions included in GROMACS
 GROMACS version | Colvars version
