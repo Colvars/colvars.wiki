@@ -1,3 +1,4 @@
+This page only lists major (feature) releases of simulation packages, not patch releases (e.g. NAMD 3.0.2). Patch release generally do not contain a specific version of the Colvars master branch, but the same version as the previous major release, possibly with later fixes added.
  [[GROMACS](#versions-included-in-GROMACS)] [[LAMMPS](#versions-included-in-LAMMPS)] [[NAMD](#versions-included-in-NAMD)] [[VMD](#versions-included-in-VMD)]
 
 ### Versions included in GROMACS
@@ -31,8 +32,6 @@ stable_4Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/l
 stable_29Aug2014 | [2024-06-04](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2014)
 
 ### Versions included in NAMD
-(Note: the Colvars version included in NAMD 2.12 is the same as the one included in 2.12b1 with only bugfixes applied: therefore, NAMD 2.12 does not correspond to a specific version of the Colvars source tree)
-
 NAMD version | Colvars version
 -------------- | ---------------
 3.1 | [2025-08-27](https://github.com/Colvars/colvars/tree/namd-3.1)
