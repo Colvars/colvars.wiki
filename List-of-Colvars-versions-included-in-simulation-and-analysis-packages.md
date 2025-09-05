@@ -36,7 +36,7 @@ stable_29Aug2014 | [2024-06-04](https://github.com/Colvars/colvars/tree/lammps-s
 ### Versions included in NAMD
 NAMD version | Colvars version
 -------------- | ---------------
-3.1 | [2025-08-27](https://github.com/Colvars/colvars/tree/namd-3.1)
+3.1 | [2025-08-30](https://github.com/Colvars/colvars/tree/namd-3.1)
 3.0 | [2024-06-04](https://github.com/Colvars/colvars/tree/namd-3.0)
 2.14 | [2020-07-07](https://github.com/Colvars/colvars/releases/tag/namd-2.14)
 2.13 | [2018-10-16](https://github.com/Colvars/colvars/releases/tag/namd-2.13)
