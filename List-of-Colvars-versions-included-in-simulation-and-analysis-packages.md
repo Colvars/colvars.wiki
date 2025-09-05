@@ -46,7 +46,7 @@ NAMD version | Colvars version
 ### Versions included in VMD
 VMD version | Colvars version
 -------------- | ---------------
-1.9.4a58 | [2022-04-14](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.4a58)
+1.9.4 | [2023-05-01](https://github.com/Colvars/colvars/tree/vmd-1.9.4)
 1.9.3 | [2016-10-26](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.3)
 1.9.2 | [2014-10-13](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.2)
 
