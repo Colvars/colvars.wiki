@@ -303,6 +303,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-09-18** opt: optimize the forces or gradients from q to the fitting group [[#849](https://github.com/Colvars/colvars/pull/849)]
 - **2025-09-05** fix: update the total charge and total mass from AOS to SOA [[#854](https://github.com/Colvars/colvars/pull/854)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-09-05** Remove legacy Makefile support for LAMMPS package [[#853](https://github.com/Colvars/colvars/pull/853)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS))
 - **2025-09-05** Fix cut and paste error in dipole_angle gradients [[#856](https://github.com/Colvars/colvars/pull/856)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
