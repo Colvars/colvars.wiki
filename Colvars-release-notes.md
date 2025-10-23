@@ -307,6 +307,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-10-23** test: Functional test for atomPermutation [[#873](https://github.com/Colvars/colvars/pull/873)]
 - **2025-10-15** Fix debug gradients recalc gradients [[#868](https://github.com/Colvars/colvars/pull/868)]
 - **2025-10-13** Make non-MTS colvars always awake [[#866](https://github.com/Colvars/colvars/pull/866)]
 - **2025-09-18** opt: optimize the forces or gradients from q to the fitting group [[#849](https://github.com/Colvars/colvars/pull/849)]
@@ -614,4 +616,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-10-15
+This page was last updated on: 2025-10-23
