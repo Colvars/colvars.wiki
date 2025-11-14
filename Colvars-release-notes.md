@@ -309,6 +309,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-11-14** [RFC] Calculate atom groups on GPU [[#826](https://github.com/Colvars/colvars/pull/826)]
 - **2025-11-14** Separate NAMD GlobalMaster and colvarproxy_namd classes [[#803](https://github.com/Colvars/colvars/pull/803)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-10-23** test: Functional test for atomPermutation [[#873](https://github.com/Colvars/colvars/pull/873)]
 - **2025-10-15** Fix debug gradients recalc gradients [[#868](https://github.com/Colvars/colvars/pull/868)]
