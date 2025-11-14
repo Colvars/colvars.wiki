@@ -308,6 +308,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-11-14** Separate NAMD GlobalMaster and colvarproxy_namd classes [[#803](https://github.com/Colvars/colvars/pull/803)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-10-23** test: Functional test for atomPermutation [[#873](https://github.com/Colvars/colvars/pull/873)]
 - **2025-10-15** Fix debug gradients recalc gradients [[#868](https://github.com/Colvars/colvars/pull/868)]
 - **2025-10-13** Make non-MTS colvars always awake [[#866](https://github.com/Colvars/colvars/pull/866)]
@@ -333,7 +335,7 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2025-06-26** Support the NAMD CudaGlobalMaster interface on HIP [[#810](https://github.com/Colvars/colvars/pull/810)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-06-10** fix: fix the calculation of bias factor with off-grid hills [[#808](https://github.com/Colvars/colvars/pull/808)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-05-26** Correctly implement parallel OPES [[#794](https://github.com/Colvars/colvars/pull/794)]
-- **2025-05-23** Weighted Poisson integration [[#799](https://github.com/Colvars/colvars/pull/799)]
+- **2025-05-23** Preparation work for Weighted Poisson integration [[#799](https://github.com/Colvars/colvars/pull/799)]
 - **2025-05-12** [RFC] Example use of NAMD CudaGlobalMaster interface [[#783](https://github.com/Colvars/colvars/pull/783)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-04-30** fix: synchronize the reduction change from NAMD [[#801](https://github.com/Colvars/colvars/pull/801)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-04-30** Rename m_output_index to output_component in torchANN [[#798](https://github.com/Colvars/colvars/pull/798)]
@@ -616,4 +618,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-10-23
+This page was last updated on: 2025-11-14
