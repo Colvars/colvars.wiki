@@ -310,6 +310,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-11-15** fix: fix the typo in using accumulate_cpu_force_kernel [[#883](https://github.com/Colvars/colvars/pull/883)]
 - **2025-11-14** [RFC] Calculate atom groups on GPU [[#826](https://github.com/Colvars/colvars/pull/826)]
 - **2025-11-14** Separate NAMD GlobalMaster and colvarproxy_namd classes [[#803](https://github.com/Colvars/colvars/pull/803)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-10-23** test: Functional test for atomPermutation [[#873](https://github.com/Colvars/colvars/pull/873)]
@@ -620,4 +622,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-11-14
+This page was last updated on: 2025-11-15
