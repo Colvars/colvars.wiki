@@ -311,12 +311,10 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
-
-- **2025-11-17** build: copy the CUDA source files and CudaGM files to NAMD [[#885](https://github.com/Colvars/colvars/pull/885)]
+- **2025-11-20** feat: Emphasize Colvars error message in NAMD [[#889](https://github.com/Colvars/colvars/pull/889)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-11-15** fix: fix the typo in using accumulate_cpu_force_kernel [[#883](https://github.com/Colvars/colvars/pull/883)]
 - **2025-11-14** [RFC] Calculate atom groups on GPU [[#826](https://github.com/Colvars/colvars/pull/826)]
 - **2025-11-14** Separate NAMD GlobalMaster and colvarproxy_namd classes [[#803](https://github.com/Colvars/colvars/pull/803)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
-- **2025-10-23** test: Functional test for atomPermutation [[#873](https://github.com/Colvars/colvars/pull/873)]
 - **2025-10-15** Fix debug gradients recalc gradients [[#868](https://github.com/Colvars/colvars/pull/868)]
 - **2025-10-13** Make non-MTS colvars always awake [[#866](https://github.com/Colvars/colvars/pull/866)]
 - **2025-09-18** opt: optimize the forces or gradients from q to the fitting group [[#849](https://github.com/Colvars/colvars/pull/849)]
@@ -624,4 +622,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-11-17
+This page was last updated on: 2025-11-20
