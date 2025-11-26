@@ -313,6 +313,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-11-26** fix: accept extended Lagrangian colvars in VMD [[#895](https://github.com/Colvars/colvars/pull/895)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-11-26** doc: urge users the importance of specifying names for sub-CVs [[#896](https://github.com/Colvars/colvars/pull/896)]
 - **2025-11-21** build: guard the CUDAGM interface by NAMD_CUDA and NAMD_HIP macros [[#888](https://github.com/Colvars/colvars/pull/888)]
 - **2025-11-20** feat: Emphasize Colvars error message in NAMD [[#889](https://github.com/Colvars/colvars/pull/889)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
