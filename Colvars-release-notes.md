@@ -314,6 +314,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-12-04** fix: fix the out-of-bound access in from_simple_string [[#897](https://github.com/Colvars/colvars/pull/897)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-11-26** fix: accept extended Lagrangian colvars in VMD [[#895](https://github.com/Colvars/colvars/pull/895)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-11-26** doc: urge users the importance of specifying names for sub-CVs [[#896](https://github.com/Colvars/colvars/pull/896)]
 - **2025-11-21** build: guard the CUDAGM interface by NAMD_CUDA and NAMD_HIP macros [[#888](https://github.com/Colvars/colvars/pull/888)]
@@ -628,4 +630,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-11-26
+This page was last updated on: 2025-12-04
