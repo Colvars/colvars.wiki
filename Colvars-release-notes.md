@@ -319,6 +319,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2025-12-12** Implement RMSD on GPU [[#881](https://github.com/Colvars/colvars/pull/881)]
 - **2025-12-05** Warn when discarding state of unknown object [[#893](https://github.com/Colvars/colvars/pull/893)]
 - **2025-12-05** Update issue templates [[#880](https://github.com/Colvars/colvars/pull/880)]
 - **2025-12-05** Trap floating-point exceptions [[#877](https://github.com/Colvars/colvars/pull/877)]
@@ -638,4 +640,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2025-12-09
+This page was last updated on: 2025-12-12
