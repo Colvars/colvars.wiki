@@ -323,6 +323,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-01-22** Do not require harmonic walls start with nonzero k [[#906](https://github.com/Colvars/colvars/pull/906)]
 - **2026-01-13** Fix: Implement numerically safe switching function [[#904](https://github.com/Colvars/colvars/pull/904)]
 - **2025-12-17** Fix reinitialization issues when using total forces in NAMD [[#887](https://github.com/Colvars/colvars/pull/887)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-12-16** fix: initialize variable, appease Coverity [[#901](https://github.com/Colvars/colvars/pull/901)]
