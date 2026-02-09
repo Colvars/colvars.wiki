@@ -324,13 +324,13 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+- **2026-02-09** fix: the macros of determining the device code should be reversed [[#917](https://github.com/Colvars/colvars/pull/917)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-01-22** Do not require harmonic walls start with nonzero k [[#906](https://github.com/Colvars/colvars/pull/906)]
 - **2026-01-13** Fix: Implement numerically safe switching function [[#904](https://github.com/Colvars/colvars/pull/904)]
 - **2025-12-17** Fix reinitialization issues when using total forces in NAMD [[#887](https://github.com/Colvars/colvars/pull/887)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-12-16** fix: initialize variable, appease Coverity [[#901](https://github.com/Colvars/colvars/pull/901)]
 - **2025-12-12** Implement RMSD on GPU [[#881](https://github.com/Colvars/colvars/pull/881)]
 - **2025-12-05** Warn when discarding state of unknown object [[#893](https://github.com/Colvars/colvars/pull/893)]
-- **2025-12-05** Update issue templates [[#880](https://github.com/Colvars/colvars/pull/880)]
 - **2025-12-05** Trap floating-point exceptions [[#877](https://github.com/Colvars/colvars/pull/877)]
 - **2025-12-05** Copy Colvars CUDA source code to all supported platforms [[#890](https://github.com/Colvars/colvars/pull/890)]
 - **2025-12-04** fix: fix the out-of-bound access in from_simple_string [[#897](https://github.com/Colvars/colvars/pull/897)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
@@ -648,4 +648,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-02-06
+This page was last updated on: 2026-02-09
