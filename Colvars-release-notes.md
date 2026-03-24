@@ -325,6 +325,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-03-24** Refactor: replace static colvarmodule with class member [[#886](https://github.com/Colvars/colvars/pull/886)]
 - **2026-03-19** Step up language requirements to C++17 [[#922](https://github.com/Colvars/colvars/pull/922)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
 - **2026-02-09** fix: the macros of determining the device code should be reversed [[#917](https://github.com/Colvars/colvars/pull/917)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-01-22** Do not require harmonic walls start with nonzero k [[#906](https://github.com/Colvars/colvars/pull/906)]
@@ -650,4 +652,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-03-20
+This page was last updated on: 2026-03-24
