@@ -328,6 +328,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-03-30** colvars_grid improvements [[#912](https://github.com/Colvars/colvars/pull/912)]
 - **2026-03-24** fix: fix the compilation of the CUDAGM plugin [[#923](https://github.com/Colvars/colvars/pull/923)]
 - **2026-03-24** fix: Use Lattice::wrap_nearest_delta() for triclinic unit cells in NAMD [[#918](https://github.com/Colvars/colvars/pull/918)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-03-24** Refactor: replace static colvarmodule with class member [[#886](https://github.com/Colvars/colvars/pull/886)]
@@ -656,4 +658,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-03-24
+This page was last updated on: 2026-03-30
