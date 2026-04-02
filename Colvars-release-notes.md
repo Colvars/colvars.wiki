@@ -330,6 +330,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-04-02** refactor: remove unused dq0_1 in calc_fit_forces_impl [[#927](https://github.com/Colvars/colvars/pull/927)]
 - **2026-03-30** colvars_grid improvements [[#912](https://github.com/Colvars/colvars/pull/912)]
 - **2026-03-30** Simplify and optimize coordination numbers [[#909](https://github.com/Colvars/colvars/pull/909)]
 - **2026-03-24** fix: fix the compilation of the CUDAGM plugin [[#923](https://github.com/Colvars/colvars/pull/923)]
@@ -660,4 +662,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-03-30
+This page was last updated on: 2026-04-02
