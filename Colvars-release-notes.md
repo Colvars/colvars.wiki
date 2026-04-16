@@ -332,6 +332,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-04-16** Loop over replicas when computing well-tempered metadynamics scaling factor [[#820](https://github.com/Colvars/colvars/pull/820)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-04-16** Backport updates to LAMMPS interface files [[#916](https://github.com/Colvars/colvars/pull/916)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS))
 - **2026-04-02** refactor: remove unused dq0_1 in calc_fit_forces_impl [[#927](https://github.com/Colvars/colvars/pull/927)]
 - **2026-03-30** colvars_grid improvements [[#912](https://github.com/Colvars/colvars/pull/912)]
