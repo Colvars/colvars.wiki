@@ -32,7 +32,6 @@ stable_17Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/
 stable_5Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/lammps-stable_5Nov2016)
 stable_4Nov2016 | [2016-10-21](https://github.com/Colvars/colvars/releases/tag/lammps-stable_4Nov2016)
 stable_29Aug2014 | [2024-06-04](https://github.com/Colvars/colvars/tree/lammps-stable_29Aug2014)
-updates | [2026-03-24](https://github.com/Colvars/colvars/tree/lammps-updates)
 
 ### Versions included in NAMD
 NAMD version | Colvars version
@@ -53,4 +52,4 @@ VMD version | Colvars version
 1.9.2 | [2014-10-13](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.2)
 
 
-This page was last updated on: 2026-04-02
+This page was last updated on: 2026-04-16
