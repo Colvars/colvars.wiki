@@ -334,6 +334,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-04-29** Update Colvars_traj documentation [[#929](https://github.com/Colvars/colvars/pull/929)]
 - **2026-04-22** Add HIP support for the unit tests [[#894](https://github.com/Colvars/colvars/pull/894)]
 - **2026-04-16** Loop over replicas when computing well-tempered metadynamics scaling factor [[#820](https://github.com/Colvars/colvars/pull/820)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-04-16** Backport updates to LAMMPS interface files [[#916](https://github.com/Colvars/colvars/pull/916)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS))
@@ -668,4 +670,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-04-22
+This page was last updated on: 2026-04-29
