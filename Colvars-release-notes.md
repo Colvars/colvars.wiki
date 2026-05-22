@@ -337,6 +337,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-05-22** perf: fix performance regression when using CUDAGM with CPU Colvars [[#934](https://github.com/Colvars/colvars/pull/934)]
 - **2026-05-20** Fix: better test for MTS eABF [[#932](https://github.com/Colvars/colvars/pull/932)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-05-12** refactor: update the implementation of COLVARS_SYNC_WARP on HIP [[#933](https://github.com/Colvars/colvars/pull/933)]
 - **2026-04-29** Update Colvars_traj documentation [[#929](https://github.com/Colvars/colvars/pull/929)]
@@ -674,4 +676,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-05-20
+This page was last updated on: 2026-05-22
