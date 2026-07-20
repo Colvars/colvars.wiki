@@ -342,7 +342,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
 - **2026-07-20** fix: fix MSVC compilation warning about <stacktrace> [[#941](https://github.com/Colvars/colvars/pull/941)]
+- **2026-07-20** fix: correctly implement the wrap function for orientation_angle [[#943](https://github.com/Colvars/colvars/pull/943)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-07-09** test: add a triclininc water box test for GROMACS [[#939](https://github.com/Colvars/colvars/pull/939)]
 - **2026-07-07** test: add a NAMD PBC distance test using Apoa1 [[#936](https://github.com/Colvars/colvars/pull/936)]
 - **2026-06-29** Fix vmd metadynamics errors [[#937](https://github.com/Colvars/colvars/pull/937)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
