@@ -342,11 +342,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
-
+- **2026-07-22** Improve documentation of spinAngle and tilt [[#945](https://github.com/Colvars/colvars/pull/945)]
 - **2026-07-20** fix: fix MSVC compilation warning about <stacktrace> [[#941](https://github.com/Colvars/colvars/pull/941)]
 - **2026-07-20** fix: correctly implement the wrap function for orientation_angle [[#943](https://github.com/Colvars/colvars/pull/943)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
-- **2026-07-09** test: add a triclininc water box test for GROMACS [[#939](https://github.com/Colvars/colvars/pull/939)]
-- **2026-07-07** test: add a NAMD PBC distance test using Apoa1 [[#936](https://github.com/Colvars/colvars/pull/936)]
 - **2026-06-29** Fix vmd metadynamics errors [[#937](https://github.com/Colvars/colvars/pull/937)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-05-22** perf: fix performance regression when using CUDAGM with CPU Colvars [[#934](https://github.com/Colvars/colvars/pull/934)]
 - **2026-05-20** Fix: better test for MTS eABF [[#932](https://github.com/Colvars/colvars/pull/932)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
@@ -358,7 +356,7 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2026-04-02** refactor: remove unused dq0_1 in calc_fit_forces_impl [[#927](https://github.com/Colvars/colvars/pull/927)]
 - **2026-03-30** colvars_grid improvements [[#912](https://github.com/Colvars/colvars/pull/912)]
 - **2026-03-30** Simplify and optimize coordination numbers [[#909](https://github.com/Colvars/colvars/pull/909)]
-- **2026-03-24** fix: fix the compilation of the CUDAGM plugin [[#923](https://github.com/Colvars/colvars/pull/923)]
+- **2026-03-24** fix: fix the compilation of the CUDAGM plugin [[#923](https://github.com/Colvars/colvars/pull/923)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-03-24** fix: Use Lattice::wrap_nearest_delta() for triclinic unit cells in NAMD [[#918](https://github.com/Colvars/colvars/pull/918)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-03-24** Refactor: replace static colvarmodule with class member [[#886](https://github.com/Colvars/colvars/pull/886)]
 - **2026-03-19** Step up language requirements to C++17 [[#922](https://github.com/Colvars/colvars/pull/922)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
@@ -686,4 +684,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-07-20
+This page was last updated on: 2026-07-22
