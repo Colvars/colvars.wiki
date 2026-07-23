@@ -348,9 +348,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2026-06-29** Fix vmd metadynamics errors [[#937](https://github.com/Colvars/colvars/pull/937)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-05-22** perf: fix performance regression when using CUDAGM with CPU Colvars [[#934](https://github.com/Colvars/colvars/pull/934)]
 - **2026-05-20** Fix: better test for MTS eABF [[#932](https://github.com/Colvars/colvars/pull/932)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
-- **2026-05-12** refactor: update the implementation of COLVARS_SYNC_WARP on HIP [[#933](https://github.com/Colvars/colvars/pull/933)]
+- **2026-05-12** refactor: update the implementation of COLVARS_SYNC_WARP on HIP [[#933](https://github.com/Colvars/colvars/pull/933)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-04-29** Update Colvars_traj documentation [[#929](https://github.com/Colvars/colvars/pull/929)]
-- **2026-04-22** Add HIP support for the unit tests [[#894](https://github.com/Colvars/colvars/pull/894)]
+- **2026-04-22** Add HIP support for the unit tests [[#894](https://github.com/Colvars/colvars/pull/894)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-04-16** Loop over replicas when computing well-tempered metadynamics scaling factor [[#820](https://github.com/Colvars/colvars/pull/820)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-04-16** Backport updates to LAMMPS interface files [[#916](https://github.com/Colvars/colvars/pull/916)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS))
 - **2026-04-02** refactor: remove unused dq0_1 in calc_fit_forces_impl [[#927](https://github.com/Colvars/colvars/pull/927)]
@@ -365,17 +365,17 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2026-01-13** Fix: Implement numerically safe switching function [[#904](https://github.com/Colvars/colvars/pull/904)]
 - **2025-12-17** Fix reinitialization issues when using total forces in NAMD [[#887](https://github.com/Colvars/colvars/pull/887)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-12-16** fix: initialize variable, appease Coverity [[#901](https://github.com/Colvars/colvars/pull/901)]
-- **2025-12-12** Implement RMSD on GPU [[#881](https://github.com/Colvars/colvars/pull/881)]
+- **2025-12-12** Implement RMSD on GPU [[#881](https://github.com/Colvars/colvars/pull/881)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-12-05** Warn when discarding state of unknown object [[#893](https://github.com/Colvars/colvars/pull/893)]
 - **2025-12-05** Trap floating-point exceptions [[#877](https://github.com/Colvars/colvars/pull/877)]
-- **2025-12-05** Copy Colvars CUDA source code to all supported platforms [[#890](https://github.com/Colvars/colvars/pull/890)]
+- **2025-12-05** Copy Colvars CUDA source code to all supported platforms [[#890](https://github.com/Colvars/colvars/pull/890)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-12-04** fix: fix the out-of-bound access in from_simple_string [[#897](https://github.com/Colvars/colvars/pull/897)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-11-26** fix: accept extended Lagrangian colvars in VMD [[#895](https://github.com/Colvars/colvars/pull/895)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-11-26** doc: urge users the importance of specifying names for sub-CVs [[#896](https://github.com/Colvars/colvars/pull/896)]
-- **2025-11-21** build: guard the CUDAGM interface by NAMD_CUDA and NAMD_HIP macros [[#888](https://github.com/Colvars/colvars/pull/888)]
+- **2025-11-21** build: guard the CUDAGM interface by NAMD_CUDA and NAMD_HIP macros [[#888](https://github.com/Colvars/colvars/pull/888)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-11-20** feat: Emphasize Colvars error message in NAMD [[#889](https://github.com/Colvars/colvars/pull/889)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
-- **2025-11-15** fix: fix the typo in using accumulate_cpu_force_kernel [[#883](https://github.com/Colvars/colvars/pull/883)]
-- **2025-11-14** [RFC] Calculate atom groups on GPU [[#826](https://github.com/Colvars/colvars/pull/826)]
+- **2025-11-15** fix: fix the typo in using accumulate_cpu_force_kernel [[#883](https://github.com/Colvars/colvars/pull/883)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
+- **2025-11-14** [RFC] Calculate atom groups on GPU [[#826](https://github.com/Colvars/colvars/pull/826)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-11-14** Separate NAMD GlobalMaster and colvarproxy_namd classes [[#803](https://github.com/Colvars/colvars/pull/803)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2025-10-15** Fix debug gradients recalc gradients [[#868](https://github.com/Colvars/colvars/pull/868)]
 - **2025-10-13** Make non-MTS colvars always awake [[#866](https://github.com/Colvars/colvars/pull/866)]
@@ -386,7 +386,7 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2025-09-05** Fix cut and paste error in dipole_angle gradients [[#856](https://github.com/Colvars/colvars/pull/856)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-08-30** Optimize the calculation of fit gradients and update the documentation (fix #560) [[#839](https://github.com/Colvars/colvars/pull/839)]
 - **2025-08-29** Define version numbers outside of headers [[#847](https://github.com/Colvars/colvars/pull/847)]
-- **2025-08-27** More functional tests [[#838](https://github.com/Colvars/colvars/pull/838)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
+- **2025-08-27** Add more functional tests and fix a gradient bug in distanceZ [[#838](https://github.com/Colvars/colvars/pull/838)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-08-22** Gradient tests [[#831](https://github.com/Colvars/colvars/pull/831)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-08-21** fix: fix a potential issue of "fit gradients" for non-scalar components with only centering but not rotating [[#824](https://github.com/Colvars/colvars/pull/824)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2025-08-21** Initialize quaternions to zero, rotations to unity [[#835](https://github.com/Colvars/colvars/pull/835)]
@@ -684,4 +684,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-07-22
+This page was last updated on: 2026-07-23
