@@ -6,6 +6,7 @@ This page only lists major (feature) releases of simulation packages, not patch 
 ### Versions included in GROMACS
 GROMACS version | Colvars version
 -------------- | ---------------
+2027 | [2025-09-18](https://github.com/Colvars/colvars/tree/gromacs-2027)
 2026 | [2025-09-18](https://github.com/Colvars/colvars/tree/gromacs-2026)
 2025 | [2024-11-14](https://github.com/Colvars/colvars/tree/gromacs-2025)
 2024 | [2023-12-05](https://github.com/Colvars/colvars/tree/gromacs-2024)
