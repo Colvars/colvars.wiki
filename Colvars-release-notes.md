@@ -342,6 +342,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-07-27** test: fix run_tests.sh in GROMACS test suite [[#948](https://github.com/Colvars/colvars/pull/948)]
 - **2026-07-22** Improve documentation of spinAngle and tilt [[#945](https://github.com/Colvars/colvars/pull/945)]
 - **2026-07-20** fix: fix MSVC compilation warning about <stacktrace> [[#941](https://github.com/Colvars/colvars/pull/941)]
 - **2026-07-20** fix: correctly implement the wrap function for orientation_angle [[#943](https://github.com/Colvars/colvars/pull/943)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
@@ -684,4 +686,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-07-23
+This page was last updated on: 2026-07-27
