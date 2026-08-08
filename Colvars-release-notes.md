@@ -344,19 +344,19 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
-- **2026-07-27** test: fix run_tests.sh in GROMACS test suite [[#948](https://github.com/Colvars/colvars/pull/948)]
+- **2026-08-08** cleanup: Remove now unused proxy PBC distance functions [[#951](https://github.com/Colvars/colvars/pull/951)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS) [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
+- **2026-07-27** test: fix run_tests.sh in GROMACS test suite [[#948](https://github.com/Colvars/colvars/pull/948)] (labels: [GROMACS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AGROMACS))
 - **2026-07-27** Handle boundary conditions internally [[#919](https://github.com/Colvars/colvars/pull/919)]
 - **2026-07-22** Improve documentation of spinAngle and tilt [[#945](https://github.com/Colvars/colvars/pull/945)]
 - **2026-07-20** fix: fix MSVC compilation warning about <stacktrace> [[#941](https://github.com/Colvars/colvars/pull/941)]
 - **2026-07-20** fix: correctly implement the wrap function for orientation_angle [[#943](https://github.com/Colvars/colvars/pull/943)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-06-29** Fix vmd metadynamics errors [[#937](https://github.com/Colvars/colvars/pull/937)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
-- **2026-05-22** perf: fix performance regression when using CUDAGM with CPU Colvars [[#934](https://github.com/Colvars/colvars/pull/934)]
+- **2026-05-22** perf: fix performance regression when using CUDAGM with CPU Colvars [[#934](https://github.com/Colvars/colvars/pull/934)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-05-20** Fix: better test for MTS eABF [[#932](https://github.com/Colvars/colvars/pull/932)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-05-12** refactor: update the implementation of COLVARS_SYNC_WARP on HIP [[#933](https://github.com/Colvars/colvars/pull/933)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-04-29** Update Colvars_traj documentation [[#929](https://github.com/Colvars/colvars/pull/929)]
 - **2026-04-22** Add HIP support for the unit tests [[#894](https://github.com/Colvars/colvars/pull/894)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-04-16** Loop over replicas when computing well-tempered metadynamics scaling factor [[#820](https://github.com/Colvars/colvars/pull/820)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
-- **2026-04-16** Backport updates to LAMMPS interface files [[#916](https://github.com/Colvars/colvars/pull/916)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS))
 - **2026-04-02** refactor: remove unused dq0_1 in calc_fit_forces_impl [[#927](https://github.com/Colvars/colvars/pull/927)]
 - **2026-03-30** colvars_grid improvements [[#912](https://github.com/Colvars/colvars/pull/912)]
 - **2026-03-30** Simplify and optimize coordination numbers [[#909](https://github.com/Colvars/colvars/pull/909)]
