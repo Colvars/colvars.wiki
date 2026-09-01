@@ -346,6 +346,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-09-01** GPU coordnum [[#940](https://github.com/Colvars/colvars/pull/940)]
 - **2026-08-20** test: use -reprod for gmx multisim test [[#952](https://github.com/Colvars/colvars/pull/952)]
 - **2026-08-12** refactor: use separate CUDA streams for children of colvardeps and use CUDA events to synchronize the calculations [[#938](https://github.com/Colvars/colvars/pull/938)]
 - **2026-08-08** cleanup: Remove now unused proxy PBC distance functions [[#951](https://github.com/Colvars/colvars/pull/951)] (labels: [LAMMPS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ALAMMPS) [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
@@ -692,4 +694,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-08-20
+This page was last updated on: 2026-09-01
