@@ -350,6 +350,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-09-10** Optimize the switching function of coordnum on GPU [[#956](https://github.com/Colvars/colvars/pull/956)]
 - **2026-09-05** Support full initialization of volumetric maps within Colvars [[#737](https://github.com/Colvars/colvars/pull/737)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
 - **2026-09-04** Optimize the GPU pairlist of the coordnum kernel [[#955](https://github.com/Colvars/colvars/pull/955)]
 - **2026-09-03** Optimize the GPU pairlist of the selfcoordnum kernel [[#954](https://github.com/Colvars/colvars/pull/954)]
@@ -700,4 +702,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-09-05
+This page was last updated on: 2026-09-10
