@@ -353,6 +353,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-09-25** fix: make max gradient error accumulation atomic [[#960](https://github.com/Colvars/colvars/pull/960)]
 - **2026-09-23** fix: reject the use of "pmf on" without "pmfColvars" [[#959](https://github.com/Colvars/colvars/pull/959)]
 - **2026-09-14** Fix the NAMD GM interface and update the CUDAGM build files [[#958](https://github.com/Colvars/colvars/pull/958)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-09-10** Optimize the switching function of coordnum on GPU [[#956](https://github.com/Colvars/colvars/pull/956)]
@@ -706,4 +708,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-09-23
+This page was last updated on: 2026-09-25
