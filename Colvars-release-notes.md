@@ -356,6 +356,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-10-12** build: ensure the Make.depends of CUDAGM plugin remains the same [[#966](https://github.com/Colvars/colvars/pull/966)]
 - **2026-10-09** Check that the restarted step value is consistent with MTS settings [[#961](https://github.com/Colvars/colvars/pull/961)]
 - **2026-10-07** Weighted poisson integration [[#872](https://github.com/Colvars/colvars/pull/872)]
 - **2026-09-25** fix: make max gradient error accumulation atomic [[#960](https://github.com/Colvars/colvars/pull/960)]
@@ -712,4 +714,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-10-09
+This page was last updated on: 2026-10-12
