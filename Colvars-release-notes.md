@@ -359,9 +359,11 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-10-16** Merge OPES fixes from https://github.com/plumed/plumed2/pull/1463 [[#972](https://github.com/Colvars/colvars/pull/972)]
 - **2026-10-14** fix: avoid crash in VMD on MacOS [[#946](https://github.com/Colvars/colvars/pull/946)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-10-14** doc: Add pull request template, including AI-related requirements [[#963](https://github.com/Colvars/colvars/pull/963)]
-- **2026-10-12** fix: Fix compilation of library without CUDA-related headers [[#967](https://github.com/Colvars/colvars/pull/967)]
+- **2026-10-12** fix: Fix compilation of library without CUDA-related headers [[#967](https://github.com/Colvars/colvars/pull/967)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-10-09** Check that the restarted step value is consistent with MTS settings [[#961](https://github.com/Colvars/colvars/pull/961)]
 - **2026-10-07** Weighted poisson integration [[#872](https://github.com/Colvars/colvars/pull/872)]
 - **2026-09-25** fix: make max gradient error accumulation atomic [[#960](https://github.com/Colvars/colvars/pull/960)]
@@ -718,4 +720,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-10-14
+This page was last updated on: 2026-10-16
