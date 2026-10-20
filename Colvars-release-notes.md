@@ -362,7 +362,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
 - **2026-10-20** build: fix the compilation of poisson_integrator [[#982](https://github.com/Colvars/colvars/pull/982)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
+- **2026-10-20** Fix the CMake HIP build files for CUDAGM and stub interface [[#973](https://github.com/Colvars/colvars/pull/973)]
 - **2026-10-16** Small updates to the devel-tools README file [[#976](https://github.com/Colvars/colvars/pull/976)]
 - **2026-10-16** Merge OPES fixes from https://github.com/plumed/plumed2/pull/1463 [[#972](https://github.com/Colvars/colvars/pull/972)]
 - **2026-10-14** fix: avoid crash in VMD on MacOS [[#946](https://github.com/Colvars/colvars/pull/946)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
