@@ -366,6 +366,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-10-27** build: fix the HIP compilation with ROCm 6.x and gfx1030 [[#987](https://github.com/Colvars/colvars/pull/987)]
 - **2026-10-23** Refactor NAMD proxy class (preparation for CUDAGM integration) [[#970](https://github.com/Colvars/colvars/pull/970)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-10-22** doc: document groupCoordNum [[#980](https://github.com/Colvars/colvars/pull/980)]
 - **2026-10-20** chore: Use GitHub App to obtain token for pushing to master [[#983](https://github.com/Colvars/colvars/pull/983)]
@@ -732,4 +734,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-10-23
+This page was last updated on: 2026-10-27
