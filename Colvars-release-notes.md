@@ -368,6 +368,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-10-30** test: fix the atom mapping of XYZ frames in the stub interfaces [[#985](https://github.com/Colvars/colvars/pull/985)]
 - **2026-10-29** build: complete cmakefile for colvartools [[#986](https://github.com/Colvars/colvars/pull/986)]
 - **2026-10-27** build: fix the HIP compilation with ROCm 6.x and gfx1030 [[#987](https://github.com/Colvars/colvars/pull/987)]
 - **2026-10-23** Refactor NAMD proxy class (preparation for CUDAGM integration) [[#970](https://github.com/Colvars/colvars/pull/970)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
@@ -736,4 +738,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-10-29
+This page was last updated on: 2026-10-30
