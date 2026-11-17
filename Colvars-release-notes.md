@@ -371,6 +371,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-11-17** opt: Move error check on PBCs outside of frequently called function [[#1005](https://github.com/Colvars/colvars/pull/1005)] (labels: [GROMACS](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AGROMACS))
 - **2026-11-17** feat: Let alchLambda use default boundaries [[#1000](https://github.com/Colvars/colvars/pull/1000)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [TinkerHP](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ATinkerHP))
 - **2026-11-09** doc: fix errors in the reference manual [[#995](https://github.com/Colvars/colvars/pull/995)]
 - **2026-10-30** test: fix the atom mapping of XYZ frames in the stub interfaces [[#985](https://github.com/Colvars/colvars/pull/985)]
