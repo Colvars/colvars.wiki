@@ -377,6 +377,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-03** fix(vmd): send long log lines to VMD in pieces [[#1022](https://github.com/Colvars/colvars/pull/1022)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-03** fix(opes): avoid division by zero when the restart frequency is zero [[#1019](https://github.com/Colvars/colvars/pull/1019)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-03** ci: Don't build NAMD with AVX512 [[#1024](https://github.com/Colvars/colvars/pull/1024)]
 - **2026-11-24** refactor: completely remove static colvardeps [[#925](https://github.com/Colvars/colvars/pull/925)]
