@@ -375,6 +375,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-03** fix(opes): avoid division by zero when the restart frequency is zero [[#1019](https://github.com/Colvars/colvars/pull/1019)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-11-24** refactor: completely remove static colvardeps [[#925](https://github.com/Colvars/colvars/pull/925)]
 - **2026-11-24** doc: build the HTML manuals with LaTeXML [[#996](https://github.com/Colvars/colvars/pull/996)]
 - **2026-11-20** fix: make the code compatible with CUDA 11 [[#1006](https://github.com/Colvars/colvars/pull/1006)]
@@ -750,4 +752,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-11-28
+This page was last updated on: 2026-12-03
