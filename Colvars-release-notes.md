@@ -379,7 +379,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
 - **2026-12-04** fix: input error instead of a crash for invalid atom groups [[#1020](https://github.com/Colvars/colvars/pull/1020)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
+- **2026-12-04** build: synchronize the build file changes from NAMD MR !718 [[#1028](https://github.com/Colvars/colvars/pull/1028)]
 - **2026-12-03** fix(vmd): send long log lines to VMD in pieces [[#1022](https://github.com/Colvars/colvars/pull/1022)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-03** fix(opes): avoid division by zero when the restart frequency is zero [[#1019](https://github.com/Colvars/colvars/pull/1019)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-03** ci: Don't build NAMD with AVX512 [[#1024](https://github.com/Colvars/colvars/pull/1024)]
