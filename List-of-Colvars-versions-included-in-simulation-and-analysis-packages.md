@@ -54,4 +54,4 @@ VMD version | Colvars version
 1.9.2 | [2014-10-13](https://github.com/Colvars/colvars/releases/tag/vmd-1.9.2)
 
 
-This page was last updated on: 2026-12-04
+This page was last updated on: 2026-12-08
