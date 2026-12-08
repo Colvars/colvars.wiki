@@ -381,6 +381,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-08** Fixes suggested by clang-tidy [[#867](https://github.com/Colvars/colvars/pull/867)]
 - **2026-12-04** fix: input error instead of a crash for invalid atom groups [[#1020](https://github.com/Colvars/colvars/pull/1020)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
 - **2026-12-04** doc: update PR template to include "target engine release(s)" [[#1029](https://github.com/Colvars/colvars/pull/1029)]
 - **2026-12-04** build: synchronize the build file changes from NAMD MR !718 [[#1028](https://github.com/Colvars/colvars/pull/1028)]
