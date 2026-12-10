@@ -383,6 +383,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-10** Integrate the code currently shared by the GlobalMaster and CUDAGlobalMaster NAMD interfaces [[#914](https://github.com/Colvars/colvars/pull/914)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-09** fix: return the error message of a failed CUDAGM script command [[#1030](https://github.com/Colvars/colvars/pull/1030)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD) [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-08** Fixes suggested by clang-tidy [[#867](https://github.com/Colvars/colvars/pull/867)]
 - **2026-12-04** fix: input error instead of a crash for invalid atom groups [[#1020](https://github.com/Colvars/colvars/pull/1020)] (labels: [VMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3AVMD))
@@ -766,4 +768,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-12-09
+This page was last updated on: 2026-12-10
