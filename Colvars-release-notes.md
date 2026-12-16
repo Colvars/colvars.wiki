@@ -386,6 +386,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-16** fix: use volmaps_new_colvar_forces.size() instead of getRequestedGridObjects().size() [[#1044](https://github.com/Colvars/colvars/pull/1044)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-16** fix: include <cstdint> to make Colvars compatible with icpx [[#1043](https://github.com/Colvars/colvars/pull/1043)]
 - **2026-12-14** Implementation of TABF [[#998](https://github.com/Colvars/colvars/pull/998)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-10** Integrate the code currently shared by the GlobalMaster and CUDAGlobalMaster NAMD interfaces [[#914](https://github.com/Colvars/colvars/pull/914)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
