@@ -388,7 +388,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
-- **2026-12-17** fix: propagate f_cvc_gradient to nested CVCs [[#1047](https://github.com/Colvars/colvars/pull/1047)]
+
+- **2026-12-17** fix: propagate f_cvc_gradient to nested CVCs [[#1047](https://github.com/Colvars/colvars/pull/1047)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
+- **2026-12-17** fix: always load the Molecule* pointer from Node::Object() [[#1038](https://github.com/Colvars/colvars/pull/1038)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-16** fix: use volmaps_new_colvar_forces.size() instead of getRequestedGridObjects().size() [[#1044](https://github.com/Colvars/colvars/pull/1044)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-16** fix: include <cstdint> to make Colvars compatible with icpx [[#1043](https://github.com/Colvars/colvars/pull/1043)]
 - **2026-12-14** Implementation of TABF [[#998](https://github.com/Colvars/colvars/pull/998)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
