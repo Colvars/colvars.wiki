@@ -387,6 +387,8 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
+- **2026-12-17** fix: propagate f_cvc_gradient to nested CVCs [[#1047](https://github.com/Colvars/colvars/pull/1047)]
 - **2026-12-16** fix: use volmaps_new_colvar_forces.size() instead of getRequestedGridObjects().size() [[#1044](https://github.com/Colvars/colvars/pull/1044)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
 - **2026-12-16** fix: include <cstdint> to make Colvars compatible with icpx [[#1043](https://github.com/Colvars/colvars/pull/1043)]
 - **2026-12-14** Implementation of TABF [[#998](https://github.com/Colvars/colvars/pull/998)] (labels: [NAMD](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3ANAMD))
@@ -774,4 +776,4 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 - **2013-06-19** Reset masses [[#12](https://github.com/Colvars/colvars/pull/12)]
 
 
-This page was last updated on: 2026-12-16
+This page was last updated on: 2026-12-17
