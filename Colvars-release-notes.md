@@ -393,7 +393,9 @@ PRs that are specific to certain engines or fix earlier bugs are marked accordin
 
 
 
+
 - **2026-12-26** Lepton fetch [[#1057](https://github.com/Colvars/colvars/pull/1057)]
+- **2026-12-26** Fix/step zero data restart and time/history dependent biases [[#1054](https://github.com/Colvars/colvars/pull/1054)]
 - **2026-12-23** Fix the custom function wraparound [[#1052](https://github.com/Colvars/colvars/pull/1052)] (labels: [bugfix](https://github.com/Colvars/colvars/pulls?q=is%3Apr+label%3Abugfix))
 - **2026-12-22** fix: input error instead of a crash for invalid moving restraints [[#1021](https://github.com/Colvars/colvars/pull/1021)]
 - **2026-12-22** Fix raw pointer leaks [[#1014](https://github.com/Colvars/colvars/pull/1014)]
